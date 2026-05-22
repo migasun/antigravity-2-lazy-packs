@@ -3,7 +3,7 @@
 ## 專案概述
 
 此資料夾是公開發布到 GitHub 的 **Antigravity 2.0 懶人包儲存庫**。
-對應 Repo: `https://github.com/<username>/antigravity-2-lazy-packs`
+對應 Repo: `https://github.com/migasun/antigravity-2-lazy-packs`
 
 ## ⚠️ 雙倉同步與防洩漏守則
 
